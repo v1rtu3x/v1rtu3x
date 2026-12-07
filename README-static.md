@@ -15,7 +15,16 @@ I'm **Mark-Paul Tamas**, a **Product Security Engineer** working across security
 
 I'm particularly interested in where architecture meets implementation: cryptographic key handling, protocol state management, embedded software, and reproducible security testing.
 
-## `02 / merged upstream work`
+## `02 / selected projects`
+
+**[BootLab](https://github.com/v1rtu3x/BootLab)** · `secure boot / embedded verification`<br>
+A reproducible MCUboot lab that separates host `imgtool` checks, direct simulator cases with declared images, and upstream-fixture simulator proxies, with inspectable evidence records and explicit board-level limits.<br>
+[Quick start](https://github.com/v1rtu3x/BootLab#quick-start) · [Sample result](https://github.com/v1rtu3x/BootLab/blob/main/docs/examples/sample-direct-run-report.md) · [Limitations](https://github.com/v1rtu3x/BootLab/blob/main/docs/LIMITATIONS.md)
+
+**[Diffie–Hellman Simulator](https://github.com/v1rtu3x/Diffie_Hellman_Simulator)** · `embedded demonstration / protocol visualization`<br>
+An educational two-ESP32 exchange with a Python relay and React view; the repository documents the tiny demonstration parameters, unauthenticated transport boundary, and separate software-only versus physical-hardware evidence.
+
+## `03 / merged upstream work`
 
 **Mbed TLS / TF-PSA-Crypto** · `cryptographic key handling`  
 Fixed missing zeroization of sensitive shared-secret material in `psa_key_agreement()` across return paths.  
@@ -29,7 +38,7 @@ Fixed stale peer DIGESTS and pending-request state retained by `libspdm_reset_co
 Added 11 regression tests for Bluetooth Host key-pool behavior and persisted-key loading. Also improved `ROM_START_OFFSET` defaults for Cortex-M vector-table alignment in MCUboot configurations.  
 [Bluetooth tests](https://github.com/zephyrproject-rtos/zephyr/pull/122133) · [Boot configuration](https://github.com/zephyrproject-rtos/zephyr/pull/120785)
 
-## `03 / published research`
+## `04 / published research`
 
 **[A Comparative Entropy Analysis of BJT Avalanche Noise, SDR Noise and Algorithmic PRNGs](https://ieeexplore.ieee.org/document/11583673)**  
 IEEE · 2026  
@@ -43,7 +52,7 @@ Cybersecurity analysis of automated-driving handover functions.
 *Applied Sciences* · 2025  
 Threat modeling and risk assessment of a safety-critical automotive function.
 
-## `04 / connect`
+## `05 / connect`
 
 [LinkedIn](https://www.linkedin.com/in/mark-paul-tamas-7a77b0264/) · [Merged pull requests](https://github.com/search?q=author%3Av1rtu3x+is%3Apr+is%3Amerged&type=pullrequests)
 
